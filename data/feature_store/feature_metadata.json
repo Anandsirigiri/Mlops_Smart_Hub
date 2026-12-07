@@ -1,0 +1,76 @@
+{
+  "feature_store_version": "1.0.0",
+  "entity_key": "record_id",
+  "target": "curtailment_required",
+  "raw_features": [
+    "active_chargers",
+    "mean_charging_power",
+    "queued_vehicles",
+    "ambient_temperature",
+    "transformer_load",
+    "cooling_efficiency",
+    "solar_contribution",
+    "peak_tariff_period"
+  ],
+  "engineered_features": {
+    "total_charging_demand_kw": "active_chargers * mean_charging_power (kW)",
+    "net_grid_demand_kw": "total_charging_demand_kw - solar_contribution (kW)",
+    "thermal_cooling_stress": "ambient_temperature * (100 - cooling_efficiency) / 100",
+    "total_vehicle_pressure": "active_chargers + queued_vehicles (count)"
+  },
+  "feature_sets": {
+    "raw_only": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period"
+    ],
+    "raw_plus_demand": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period",
+      "total_charging_demand_kw",
+      "net_grid_demand_kw"
+    ],
+    "raw_plus_thermal_queue": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period",
+      "thermal_cooling_stress",
+      "total_vehicle_pressure"
+    ],
+    "raw_plus_all_engineered": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period",
+      "total_charging_demand_kw",
+      "net_grid_demand_kw",
+      "thermal_cooling_stress",
+      "total_vehicle_pressure"
+    ]
+  },
+  "total_records": 1200,
+  "storage_paths": {
+    "parquet": "data\\feature_store\\ev_hub_features.parquet",
+    "csv": "data\\feature_store\\ev_hub_features.csv"
+  }
+}

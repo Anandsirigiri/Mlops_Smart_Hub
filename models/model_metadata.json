@@ -1,0 +1,130 @@
+{
+  "selected_model_name": "LogisticRegression_V1_Only",
+  "baseline_model_name": "LogisticRegression_Baseline",
+  "selection_criterion": "val_f1_macro (validation data only)",
+  "registered_model_name": "ev_hub_overload_classifier",
+  "registered_model_version": "1",
+  "registered_model_alias": "production",
+  "mlflow_best_run_id": "f66974a8286b47afbbdecc4903202f16",
+  "mlflow_experiment_name": "ev_charging_hub_overload_risk",
+  "data_versions": {
+    "V1": {
+      "rows": 800,
+      "seed": 42,
+      "sha256": "22b604a51e3bc6c6"
+    },
+    "V2": {
+      "rows": 400,
+      "seed": 43,
+      "sha256": "dc43164beaffe662"
+    }
+  },
+  "locked_test_evaluation": {
+    "Final_Model": {
+      "V1_test": {
+        "f1_macro": 0.8014014014014015,
+        "precision_macro": 0.8096056291932581,
+        "recall_macro": 0.7986111111111112,
+        "accuracy": 0.80625,
+        "confusion_matrix": [
+          [
+            77,
+            11
+          ],
+          [
+            20,
+            52
+          ]
+        ],
+        "roc_auc": 0.8753156565656566
+      },
+      "V2_test": {
+        "f1_macro": 0.8177083333333333,
+        "precision_macro": 0.8132992327365729,
+        "recall_macro": 0.8266666666666667,
+        "accuracy": 0.825,
+        "confusion_matrix": [
+          [
+            25,
+            5
+          ],
+          [
+            9,
+            41
+          ]
+        ],
+        "roc_auc": 0.9179999999999999
+      },
+      "Pooled_test": {
+        "f1_macro": 0.8122359568142701,
+        "precision_macro": 0.8159184816863926,
+        "recall_macro": 0.813350930814115,
+        "accuracy": 0.8125,
+        "confusion_matrix": [
+          [
+            102,
+            16
+          ],
+          [
+            29,
+            93
+          ]
+        ],
+        "roc_auc": 0.8922617393720478
+      }
+    },
+    "Baseline_LogisticRegression": {
+      "V1_test": {
+        "f1_macro": 0.7867442142251302,
+        "precision_macro": 0.8013928511495217,
+        "recall_macro": 0.783459595959596,
+        "accuracy": 0.79375,
+        "confusion_matrix": [
+          [
+            78,
+            10
+          ],
+          [
+            23,
+            49
+          ]
+        ],
+        "roc_auc": 0.8767361111111112
+      },
+      "V2_test": {
+        "f1_macro": 0.8133333333333334,
+        "precision_macro": 0.8133333333333334,
+        "recall_macro": 0.8133333333333334,
+        "accuracy": 0.825,
+        "confusion_matrix": [
+          [
+            23,
+            7
+          ],
+          [
+            7,
+            43
+          ]
+        ],
+        "roc_auc": 0.9086666666666667
+      },
+      "Pooled_test": {
+        "f1_macro": 0.8038908882282376,
+        "precision_macro": 0.8075145318299601,
+        "recall_macro": 0.805015282022784,
+        "accuracy": 0.8041666666666667,
+        "confusion_matrix": [
+          [
+            101,
+            17
+          ],
+          [
+            30,
+            92
+          ]
+        ],
+        "roc_auc": 0.8919838844123368
+      }
+    }
+  }
+}

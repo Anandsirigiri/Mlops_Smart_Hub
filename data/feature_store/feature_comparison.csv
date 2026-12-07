@@ -1,0 +1,9 @@
+feature_set,n_features,evaluator_model,cv_f1_macro_mean,cv_f1_macro_std,cv_accuracy_mean,cv_precision_macro_mean,cv_recall_macro_mean
+raw_only,8,LogisticRegression,0.808,0.0251,0.8083,0.81,0.8081
+raw_plus_all_engineered,12,LogisticRegression,0.8052,0.0264,0.8056,0.807,0.8054
+raw_plus_demand,10,LogisticRegression,0.8024,0.0208,0.8028,0.8045,0.8026
+raw_plus_thermal_queue,10,LogisticRegression,0.801,0.0236,0.8014,0.8029,0.8012
+raw_only,8,RandomForest,0.7872,0.0346,0.7875,0.7887,0.7873
+raw_plus_demand,10,RandomForest,0.7842,0.0318,0.7847,0.7866,0.7845
+raw_plus_all_engineered,12,RandomForest,0.7831,0.0305,0.7833,0.7842,0.7833
+raw_plus_thermal_queue,10,RandomForest,0.7734,0.027,0.7736,0.7743,0.7736

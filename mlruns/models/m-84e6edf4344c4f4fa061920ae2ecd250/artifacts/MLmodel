@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/sirig/OneDrive/Desktop/New%20folder%20%282%29/ipsec/mlruns/models/m-84e6edf4344c4f4fa061920ae2ecd250/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-84e6edf4344c4f4fa061920ae2ecd250
+model_size_bytes: 95661
+model_uuid: m-84e6edf4344c4f4fa061920ae2ecd250
+prompts: null
+run_id: 56246ddd2476413a974f3f1e5036c6f6
+utc_time_created: '2026-12-07 09:33:47.766719'
